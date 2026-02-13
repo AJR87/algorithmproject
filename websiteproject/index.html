@@ -2,6 +2,19 @@
 
 <html>
   <head>
+    <script
+      src="
+https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
+"
+      defer
+    ></script>
+    <link
+      href="
+https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
+"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -17,13 +30,95 @@
     </nav>
 
     <main>
-      <h3>this is the home page</h3>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit
-        repellendus corporis, tenetur consequatur quasi enim similique
-        distinctio reiciendis a eos eveniet ducimus nemo obcaecati praesentium
-        libero facere aliquam cum molestias?
-      </p>
+      <section id="dropDown">
+        <select name="sortingAlgorithms">
+          <option value="mergeSort">Merge Sort</option>
+          <option value="selectionSort">Selection Sort</option>
+          <option value="bubbleSort">Bubble Sort</option>
+          <option value="insertionSort">Insertion Sort</option>
+        </select>
+
+        <article id="mergeSort">
+          <p>
+            1Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam
+            corporis molestias itaque debitis vero omnis repellat sequi aut
+            accusantium, incidunt adipisci eos corrupti perferendis, temporibus
+            sit optio sunt! A, aliquid.
+          </p>
+        </article>
+        <article id="selectionSort">
+          <p>
+            2Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+            Reiciendis doloribus saepe in! Ratione voluptatibus alias iste
+            dolore perspiciatis tempora id itaque fuga, corporis provident vitae
+            at ad inventore commodi minus?
+          </p>
+        </article>
+        <article id="bubbleSort">
+          <p>
+            3Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam fugit
+            non modi, voluptate nisi ut rerum aut provident hic atque quo quidem
+            distinctio sequi doloremque facere asperiores nihil temporibus
+            totam?
+          </p>
+        </article>
+        <article id="insertionSort">
+          <p>
+            4Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo,
+            nemo. Provident, veniam similique pariatur sequi asperiores quaerat
+            neque commodi repellat molestiae corrupti assumenda minima eligendi
+            perferendis molestias exercitationem, laborum impedit.
+          </p>
+        </article>
+      </section>
+
+      <section id="carousel">
+        <section class="splide" aria-label="Splide Basic HTML Example" data-slider="mergeSort">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide"><img src="assets/mergesort1.webp"/> </li>
+              <li class="splide__slide"><img src="assets/mergesort2.webp"/></li>
+              <li class="splide__slide"><img src="assets/mergesort3.webp"/></li>
+              <li class="splide__slide"><img src="assets/mergesort4.webp"/></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="splide" aria-label="Splide Basic HTML Example" data-slider="selectionSort">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide"><img src="assets/selectionsort1.webp"/></li>
+              <li class="splide__slide"><img src="assets/selectionsort2.webp"/></li>
+              <li class="splide__slide"><img src="assets/selectionsort3.webp"/></li>
+              <li class="splide__slide"><img src="assets/selectionsort4.webp"/></li>
+              <li class="splide__slide"><img src="assets/selectionsort5.webp"/></li>
+              <li class="splide__slide"><img src="assets/selectionsort6.webp"/></li>
+            </ul>
+          </div>
+        </section>
+     
+        <section class="splide" aria-label="Splide Basic HTML Example" data-slider="bubbleSort">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide"><img src="assets/bubblesort1.webp"/></li>
+              <li class="splide__slide"><img src="assets/bubblesort2.webp"/></li>
+              <li class="splide__slide"><img src="assets/bubblesort3.webp"/></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="splide" aria-label="Splide Basic HTML Example" data-slider="insertionSort">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide"><img src="assets/insertionsort1.webp"/></li>
+              <li class="splide__slide"><img src="assets/insertionsort2.webp"/></li>
+              <li class="splide__slide"><img src="assets/insertionsort3.webp"/></li>
+              <li class="splide__slide"><img src="assets/insertionsort4.webp"/></li>
+              <li class="splide__slide"><img src="assets/insertionsort5.webp"/></li>
+            </ul>
+          </div>
+        </section>
+      </section>
     </main>
   </body>
 </html>

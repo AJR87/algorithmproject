@@ -1,17 +1,20 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0px;
   background-color: rgba(175, 175, 175, 0.404);
 }
 
 main {
-  background-color: rgb(211, 211, 211);
-  margin-left: 100px;
-  margin-right: 20px;
-  padding: 20px;
-  border-radius: 8px;
-  width: 300px;
-  float: left;
+  background-color: darkslategrey;
+  padding: 50px;
+  width: 100%;
   margin-top: 100px;
+  display: flex;
+  justify-content: space-around;
+
 }
 
 h1 {
@@ -20,14 +23,16 @@ h1 {
 
 .navbar ul {
   list-style-type: none;
-  background-color: darkgrey;
   padding: 0px;
   margin: 0px;
   overflow: hidden;
-  display: inline-flex;
-  gap: 50px;
+  display: flex;
+  max-width: 980px;
+  justify-content: center;
+  gap: 20px;
 }
 .navbar a {
+  background-color: grey;
   color: white;
   text-decoration: none;
   padding: 15px;
@@ -45,4 +50,39 @@ h1 {
 
 .navbar {
   text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+main section{
+  background-color: lightgrey;
+  padding: 2rem;
+  width: 30%;
+  min-height: 300px;
+  margin: 0;
+}
+
+.splide{
+  width:100%;
+
+}
+
+.splide__slide img{
+  width: 100%;
+  height: auto;
+}
+
+.splide__slide{
+  width:100%;
+  
+  ;
+
+}
+
+.splide__slide:nth-of-type(2){
+  background:red
+}
+
+.splide__slide:nth-of-type(3){
+  background-color: green;
 }
