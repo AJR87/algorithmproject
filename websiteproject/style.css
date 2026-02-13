@@ -1,0 +1,48 @@
+body {
+  margin: 0px;
+  background-color: rgba(175, 175, 175, 0.404);
+}
+
+main {
+  background-color: rgb(211, 211, 211);
+  margin-left: 100px;
+  margin-right: 20px;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  float: left;
+  margin-top: 100px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.navbar ul {
+  list-style-type: none;
+  background-color: darkgrey;
+  padding: 0px;
+  margin: 0px;
+  overflow: hidden;
+  display: inline-flex;
+  gap: 50px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: black;
+}
+
+.navbar li {
+  float: left;
+}
+
+.navbar {
+  text-align: center;
+}
