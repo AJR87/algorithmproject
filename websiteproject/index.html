@@ -2,6 +2,7 @@
 
 <html>
   <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script
       src="
 https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
@@ -18,18 +19,29 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Sorting Algorithms</h1>
+    <header>
+      <h1>Sorting Algorithms</h1>
 
-    <nav class="navbar">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="Memory.html">Memory Usage</a></li>
-        <li><a href="Power.html">Power Consumption</a></li>
-        <li><a href="time.html">Time Effieciency</a></li>
-      </ul>
-    </nav>
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Memory.html">Memory Usage</a></li>
+          <li><a href="Power.html">Power Consumption</a></li>
+          <li><a href="time.html">Time Effieciency</a></li>
+        </ul>
+      </nav>
+    </header>
 
     <main>
+      <article class="intro">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa eius
+          dolore, debitis error aliquam impedit asperiores doloremque ex,
+          expedita id aliquid rem consequatur eveniet. Omnis alias suscipit
+          velit adipisci et!
+        </p>
+      </article>
+
       <section id="dropDown">
         <select name="sortingAlgorithms">
           <option value="mergeSort">Merge Sort</option>
@@ -73,51 +85,103 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
       </section>
 
       <section id="carousel">
-        <section class="splide" aria-label="Splide Basic HTML Example" data-slider="mergeSort">
+        <div
+          class="splide"
+          aria-label="Splide Basic HTML Example"
+          data-slider="mergeSort"
+        >
           <div class="splide__track">
             <ul class="splide__list">
-              <li class="splide__slide"><img src="assets/mergesort1.webp"/> </li>
-              <li class="splide__slide"><img src="assets/mergesort2.webp"/></li>
-              <li class="splide__slide"><img src="assets/mergesort3.webp"/></li>
-              <li class="splide__slide"><img src="assets/mergesort4.webp"/></li>
+              <li class="splide__slide">
+                <img src="assets/mergesort1.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/mergesort2.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/mergesort3.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/mergesort4.webp" />
+              </li>
             </ul>
           </div>
-        </section>
+        </div>
 
-        <section class="splide" aria-label="Splide Basic HTML Example" data-slider="selectionSort">
+        <div
+          class="splide"
+          aria-label="Splide Basic HTML Example"
+          data-slider="selectionSort"
+        >
           <div class="splide__track">
             <ul class="splide__list">
-              <li class="splide__slide"><img src="assets/selectionsort1.webp"/></li>
-              <li class="splide__slide"><img src="assets/selectionsort2.webp"/></li>
-              <li class="splide__slide"><img src="assets/selectionsort3.webp"/></li>
-              <li class="splide__slide"><img src="assets/selectionsort4.webp"/></li>
-              <li class="splide__slide"><img src="assets/selectionsort5.webp"/></li>
-              <li class="splide__slide"><img src="assets/selectionsort6.webp"/></li>
+              <li class="splide__slide">
+                <img src="assets/selectionsort1.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/selectionsort2.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/selectionsort3.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/selectionsort4.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/selectionsort5.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/selectionsort6.webp" />
+              </li>
             </ul>
           </div>
-        </section>
-     
-        <section class="splide" aria-label="Splide Basic HTML Example" data-slider="bubbleSort">
-          <div class="splide__track">
-            <ul class="splide__list">
-              <li class="splide__slide"><img src="assets/bubblesort1.webp"/></li>
-              <li class="splide__slide"><img src="assets/bubblesort2.webp"/></li>
-              <li class="splide__slide"><img src="assets/bubblesort3.webp"/></li>
-            </ul>
-          </div>
-        </section>
+        </div>
 
-        <section class="splide" aria-label="Splide Basic HTML Example" data-slider="insertionSort">
+        <div
+          class="splide"
+          aria-label="Splide Basic HTML Example"
+          data-slider="bubbleSort"
+        >
           <div class="splide__track">
             <ul class="splide__list">
-              <li class="splide__slide"><img src="assets/insertionsort1.webp"/></li>
-              <li class="splide__slide"><img src="assets/insertionsort2.webp"/></li>
-              <li class="splide__slide"><img src="assets/insertionsort3.webp"/></li>
-              <li class="splide__slide"><img src="assets/insertionsort4.webp"/></li>
-              <li class="splide__slide"><img src="assets/insertionsort5.webp"/></li>
+              <li class="splide__slide">
+                <img src="assets/bubblesort1.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/bubblesort2.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/bubblesort3.webp" />
+              </li>
             </ul>
           </div>
-        </section>
+        </div>
+
+        <div
+          class="splide"
+          aria-label="Splide Basic HTML Example"
+          data-slider="insertionSort"
+        >
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide">
+                <img src="assets/insertionsort1.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/insertionsort2.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/insertionsort3.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/insertionsort4.webp" />
+              </li>
+              <li class="splide__slide">
+                <img src="assets/insertionsort5.webp" />
+              </li>
+            </ul>
+          </div>
+        </div>
       </section>
     </main>
   </body>

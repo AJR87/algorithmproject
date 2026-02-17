@@ -1,24 +1,49 @@
+:root {
+  --step--2: clamp(0.7813rem, 0.7736rem + 0.0341vw, 0.8rem);
+  --step--1: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
+  --step-0: clamp(1.125rem, 1.0739rem + 0.2273vw, 1.25rem);
+  --step-1: clamp(1.35rem, 1.2631rem + 0.3864vw, 1.5625rem);
+  --step-2: clamp(1.62rem, 1.4837rem + 0.6057vw, 1.9531rem);
+  --step-3: clamp(1.944rem, 1.7405rem + 0.9044vw, 2.4414rem);
+  --step-4: clamp(2.3328rem, 2.0387rem + 1.3072vw, 3.0518rem);
+  --step-5: clamp(2.7994rem, 2.384rem + 1.8461vw, 3.8147rem);
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
+  font-size: var(--step-0);
   margin: 0px;
   background-color: rgba(175, 175, 175, 0.404);
+  font-family:
+    Optima,
+    Candara,
+    Noto Sans,
+    source-sans-pro,
+    sans-serif;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
 }
 
 main {
   background-color: darkslategrey;
   padding: 50px;
   width: 100%;
-  margin-top: 100px;
-  display: flex;
-  justify-content: space-around;
-
+  gap: 50px;
+  display: grid;
+  grid-template-columns: 1fr;
 }
 
 h1 {
   text-align: center;
+  margin: 0px;
 }
 
 .navbar ul {
@@ -35,7 +60,7 @@ h1 {
   background-color: grey;
   color: white;
   text-decoration: none;
-  padding: 15px;
+  padding: 8px 16px;
   display: block;
   text-align: center;
 }
@@ -54,35 +79,63 @@ h1 {
   justify-content: center;
 }
 
-main section{
+main section {
   background-color: lightgrey;
   padding: 2rem;
-  width: 30%;
+  width: 100%;
   min-height: 300px;
   margin: 0;
 }
 
-.splide{
-  width:100%;
-
+.splide {
+  width: 100%;
 }
 
-.splide__slide img{
+.splide__slide img {
   width: 100%;
   height: auto;
 }
 
-.splide__slide{
-  width:100%;
-  
-  ;
-
+.splide__slide {
+  width: 100%;
 }
 
-.splide__slide:nth-of-type(2){
-  background:red
+.splide__slide:nth-of-type(2) {
+  background: red;
 }
 
-.splide__slide:nth-of-type(3){
+.splide__slide:nth-of-type(3) {
   background-color: green;
+}
+
+table {
+  border: solid 2px black;
+  width: 100%;
+  border-collapse: collapse;
+}
+td {
+  padding: 2px;
+  text-align: center;
+}
+
+thead,
+.last {
+  border-bottom: 2px solid black;
+}
+
+.intro {
+  width: 100%;
+  background-color: lightgrey;
+  padding: 2rem;
+}
+
+@media screen and (min-width: 800px) {
+  .intro {
+    grid-column: 1/3;
+  }
+
+  main {
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+  }
 }
