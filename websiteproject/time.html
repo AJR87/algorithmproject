@@ -6,25 +6,109 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Sorting Algorithms</h1>
+    <header>
+      <h1>Sorting Algorithms</h1>
 
-    <nav class="navbar">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="Memory.html">Memory Usage</a></li>
-        <li><a href="Power.html">Power Consumption</a></li>
-        <li><a href="time.html">Time Effieciency</a></li>
-      </ul>
-    </nav>
-
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Memory.html">Memory Usage</a></li>
+          <li><a href="Power.html">Power Consumption</a></li>
+          <li><a href="time.html">Time Effieciency</a></li>
+        </ul>
+      </nav>
+    </header>
     <main>
-      <h3>this is the time page</h3>
-      <p>
+      <section>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit
         repellendus corporis, tenetur consequatur quasi enim similique
         distinctio reiciendis a eos eveniet ducimus nemo obcaecati praesentium
         libero facere aliquam cum molestias?
-      </p>
+      </section>
+      <section>
+        <table border="10">
+          <thead>
+            <tr>
+              <th>Algorithm</th>
+              <th>Array Size</th>
+              <th>Time To Sort</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="4">Selection Sort</td>
+              <td>100</td>
+              <td>0.000198 Seconds</td>
+            </tr>
+            <tr>
+              <td>500</td>
+              <td>0.004807 Seconds</td>
+            </tr>
+
+            <tr>
+              <td>1000</td>
+              <td>0.020682 Seconds</td>
+            </tr>
+
+            <tr class="last">
+              <td>5000</td>
+              <td>0.552683 Seconds</td>
+            </tr>
+
+            <tr>
+              <td rowspan="4">Insertion Sort</td>
+              <td>100</td>
+              <td>0.004807 Seconds</td>
+            </tr>
+            <tr>
+              <td>500</td>
+              <td>0.006059 Seconds</td>
+            </tr>
+            <tr>
+              <td>1000</td>
+              <td>0.038755 Seconds</td>
+            </tr>
+            <tr class="last">
+              <td>5000</td>
+              <td>0.611172 Seconds</td>
+            </tr>
+            <tr>
+              <td rowspan="4">Quick Sort</td>
+              <td>100</td>
+              <td>0.000235 Seconds</td>
+            </tr>
+            <tr>
+              <td>500</td>
+              <td>0.000823 Seconds</td>
+            </tr>
+            <tr>
+              <td>1000</td>
+              <td>0.002578 Seconds</td>
+            </tr>
+            <tr class="last">
+              <td>5000</td>
+              <td>0.026627</td>
+            </tr>
+            <tr>
+              <td rowspan="4">Python Sort</td>
+              <td>100</td>
+              <td>0.000011 Seconds</td>
+            </tr>
+            <tr>
+              <td>500</td>
+              <td>0.000053 Seconds</td>
+            </tr>
+            <tr>
+              <td>1000</td>
+              <td>0.000180 Seconds</td>
+            </tr>
+            <tr class="last">
+              <td>5000</td>
+              <td>0.001850 Seconds</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
     </main>
   </body>
 </html>

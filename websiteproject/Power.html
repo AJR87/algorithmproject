@@ -24,10 +24,18 @@
         <h3>this is the power page</h3>
 
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit
-          repellendus corporis, tenetur consequatur quasi enim similique
-          distinctio reiciendis a eos eveniet ducimus nemo obcaecati praesentium
-          libero facere aliquam cum molestias?
+          The table on the left displays four different sorting algorithms and
+          compairs how much power each one uses to sort arrays of different
+          sizes. They use RAPL (running average power limit) which is the built
+          in energy sensor in cpus and use Scaphandre to read the information
+          that RAPL generates. They run this multiple times on the 4 algorithms
+          and they do it for several array sizes. They used this method because
+          it was easily replicable due to not needing physical hardware like and
+          ammeter, and it allows you to read energy down individual programs and
+          functions. The data shows that the Selection Sort and Insertion Sort
+          use significantly more energy than the python Qsort and the Quick
+          Sort, and that the power consumption scales poorly as the array size
+          increase
         </p>
       </section>
       <section>
